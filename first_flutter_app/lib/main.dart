@@ -1,9 +1,5 @@
-void main() {
-  runApp(const MyApp());
-}
+import 'package:flutter/material.dart';
 
-  void _incrementCounter() {
-    setState(() {
-      _counter++;
-    });
-  }
+void main() {
+  runApp(MaterialApp(home: Text("Hello world!")));
+}
