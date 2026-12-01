@@ -1,3 +1,39 @@
+// import 'package:flutter/material.dart';
+
+// void main() {
+//   runApp(
+//     MaterialApp(
+//       debugShowCheckedModeBanner: false,
+//       home: Scaffold(
+//         body: Container(
+//           decoration: BoxDecoration(
+//             gradient: LinearGradient(
+//               colors: [
+//                 Colors.white,
+//                 Colors.blue,
+//                 Colors.red,
+//               ],
+//               begin: Alignment.topCenter,
+//               end: Alignment.bottomCenter,
+//             ),
+//           ),
+//           child: Center(
+//             child: Text(
+//               "Hello world!",
+//               style: TextStyle(
+//                 color: Colors.white,
+//                 fontSize: 32,
+//         ), 
+//       ), 
+//     ),
+//         ),
+//       ),
+//     ),
+//   );
+// }
+
+
+
 import 'package:flutter/material.dart';
 
 void main() {
@@ -5,29 +41,18 @@ void main() {
     MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
-        body: Container(
-          decoration: BoxDecoration(
-            gradient: LinearGradient(
-              colors: [
-                Colors.white,
-                Colors.blue,
-                Colors.red,
-              ],
-              begin: Alignment.topCenter,
-              end: Alignment.bottomCenter,
-            ),
-          ),
-          child: Center(
-            child: Text(
-              "Hello world!",
-              style: TextStyle(
-                color: Colors.white,
-                fontSize: 32,
+        backgroundColor: Colors.indigo,
+        body: Center(
+          child: Text(
+            "Привет, студент! Меня зовут Олеся Мухометова!",
+            style: TextStyle(
+              color: Colors.amberAccent,
+              fontSize: 36,
+              fontWeight: FontWeight.bold,
+            ), 
+          ), 
         ), 
       ), 
-    ),
-        ),
-      ),
     ),
   );
 }
